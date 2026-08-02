@@ -1,0 +1,858 @@
+[
+  {
+    "query": "What supply chain risks does the company face?",
+    "expected_keywords": [
+      "supply chain",
+      "semiconductor",
+      "Taiwan"
+    ]
+  },
+  {
+    "query": "How did supply chain disruptions affect costs?",
+    "expected_keywords": [
+      "8%",
+      "unit costs",
+      "semiconductor"
+    ]
+  },
+  {
+    "query": "What caused the increase in unit costs?",
+    "expected_keywords": [
+      "supply chain",
+      "semiconductor",
+      "delays"
+    ]
+  },
+  {
+    "query": "By how much did unit costs increase?",
+    "expected_keywords": [
+      "8%",
+      "unit costs"
+    ]
+  },
+  {
+    "query": "Where are the third-party manufacturers located?",
+    "expected_keywords": [
+      "Taiwan",
+      "South Korea"
+    ]
+  },
+  {
+    "query": "What type of components experienced delays?",
+    "expected_keywords": [
+      "semiconductor",
+      "components"
+    ]
+  },
+  {
+    "query": "Could supply chain issues continue in the future?",
+    "expected_keywords": [
+      "continue",
+      "product demand",
+      "supply chain"
+    ]
+  },
+  {
+    "query": "How do supply chain disruptions affect product demand?",
+    "expected_keywords": [
+      "product demand",
+      "supply chain",
+      "semiconductor"
+    ]
+  },
+  {
+    "query": "What is the impact of semiconductor delays on the business?",
+    "expected_keywords": [
+      "semiconductor",
+      "8%",
+      "unit costs"
+    ]
+  },
+  {
+    "query": "Are manufacturing delays a risk factor?",
+    "expected_keywords": [
+      "delays",
+      "semiconductor",
+      "manufacturers"
+    ]
+  },
+  {
+    "query": "What regions are involved in supply chain risks?",
+    "expected_keywords": [
+      "Taiwan",
+      "South Korea"
+    ]
+  },
+  {
+    "query": "Did supply chain issues affect hardware sales?",
+    "expected_keywords": [
+      "hardware",
+      "supply chain",
+      "softness"
+    ]
+  },
+  {
+    "query": "What is the relationship between supply chain and operating margin?",
+    "expected_keywords": [
+      "component costs",
+      "operating margin",
+      "supply chain"
+    ]
+  },
+  {
+    "query": "How much did component costs affect margins?",
+    "expected_keywords": [
+      "120 basis points",
+      "component costs",
+      "operating margin"
+    ]
+  },
+  {
+    "query": "What third-party dependencies exist in manufacturing?",
+    "expected_keywords": [
+      "third-party",
+      "manufacturers",
+      "semiconductor"
+    ]
+  },
+  {
+    "query": "Is the company able to meet product demand?",
+    "expected_keywords": [
+      "product demand",
+      "supply chain",
+      "affect"
+    ]
+  },
+  {
+    "query": "What percentage cost increase came from supply disruptions?",
+    "expected_keywords": [
+      "8%",
+      "unit costs",
+      "supply chain"
+    ]
+  },
+  {
+    "query": "How did hardware sales perform?",
+    "expected_keywords": [
+      "hardware",
+      "softness",
+      "supply chain"
+    ]
+  },
+  {
+    "query": "What litigation risk does the company face?",
+    "expected_keywords": [
+      "patent",
+      "litigation",
+      "Delaware"
+    ]
+  },
+  {
+    "query": "Who filed the patent infringement claims?",
+    "expected_keywords": [
+      "competitor",
+      "patent",
+      "infringement"
+    ]
+  },
+  {
+    "query": "In which court was the lawsuit filed?",
+    "expected_keywords": [
+      "District Court",
+      "Delaware"
+    ]
+  },
+  {
+    "query": "What could happen if the litigation outcome is unfavorable?",
+    "expected_keywords": [
+      "monetary damages",
+      "injunction"
+    ]
+  },
+  {
+    "query": "Could the lawsuit affect product sales?",
+    "expected_keywords": [
+      "injunction",
+      "sell",
+      "products"
+    ]
+  },
+  {
+    "query": "What type of intellectual property claim is involved?",
+    "expected_keywords": [
+      "patent",
+      "infringement"
+    ]
+  },
+  {
+    "query": "Is the company a defendant or plaintiff in the litigation?",
+    "expected_keywords": [
+      "subject to",
+      "litigation",
+      "patent"
+    ]
+  },
+  {
+    "query": "What are the potential consequences of the patent case?",
+    "expected_keywords": [
+      "monetary damages",
+      "injunction",
+      "products"
+    ]
+  },
+  {
+    "query": "How did litigation affect operating expenses?",
+    "expected_keywords": [
+      "legal expenses",
+      "operating margin",
+      "litigation"
+    ]
+  },
+  {
+    "query": "Did legal costs impact financial performance?",
+    "expected_keywords": [
+      "legal expenses",
+      "120 basis points",
+      "margin"
+    ]
+  },
+  {
+    "query": "What is the legal exposure from the patent dispute?",
+    "expected_keywords": [
+      "patent",
+      "infringement",
+      "Delaware"
+    ]
+  },
+  {
+    "query": "Where is the patent infringement case being heard?",
+    "expected_keywords": [
+      "United States District Court",
+      "Delaware"
+    ]
+  },
+  {
+    "query": "What legal proceedings are currently pending?",
+    "expected_keywords": [
+      "litigation",
+      "patent",
+      "infringement"
+    ]
+  },
+  {
+    "query": "How did pending litigation affect the company financially?",
+    "expected_keywords": [
+      "legal expenses",
+      "operating margin",
+      "declined"
+    ]
+  },
+  {
+    "query": "Is there risk of an injunction from the lawsuit?",
+    "expected_keywords": [
+      "injunction",
+      "sell",
+      "products"
+    ]
+  },
+  {
+    "query": "Could the company face monetary damages?",
+    "expected_keywords": [
+      "monetary damages",
+      "unfavorable",
+      "outcome"
+    ]
+  },
+  {
+    "query": "What competitor-related legal risks exist?",
+    "expected_keywords": [
+      "competitor",
+      "patent",
+      "infringement"
+    ]
+  },
+  {
+    "query": "How did tariffs affect cost of goods sold?",
+    "expected_keywords": [
+      "tariff",
+      "3-5%",
+      "cost of goods"
+    ]
+  },
+  {
+    "query": "What is the estimated impact of tariffs on COGS?",
+    "expected_keywords": [
+      "3-5%",
+      "cost of goods",
+      "tariff"
+    ]
+  },
+  {
+    "query": "What trade policy changes could affect the company?",
+    "expected_keywords": [
+      "trade policy",
+      "tariffs",
+      "imported"
+    ]
+  },
+  {
+    "query": "Are tariffs expected to remain in effect?",
+    "expected_keywords": [
+      "tariff schedules",
+      "next fiscal year"
+    ]
+  },
+  {
+    "query": "How do imported component tariffs affect costs?",
+    "expected_keywords": [
+      "imported components",
+      "tariff",
+      "3-5%"
+    ]
+  },
+  {
+    "query": "What is the tariff risk for the next fiscal year?",
+    "expected_keywords": [
+      "tariff",
+      "next fiscal year",
+      "3-5%"
+    ]
+  },
+  {
+    "query": "Could international trade policy changes increase costs?",
+    "expected_keywords": [
+      "trade policy",
+      "tariffs",
+      "cost of goods"
+    ]
+  },
+  {
+    "query": "What percentage increase in COGS could tariffs cause?",
+    "expected_keywords": [
+      "3-5%",
+      "cost of goods sold"
+    ]
+  },
+  {
+    "query": "Are there risks from changes in trade policy?",
+    "expected_keywords": [
+      "trade policy",
+      "tariffs",
+      "imported"
+    ]
+  },
+  {
+    "query": "How could tariff schedules impact the business?",
+    "expected_keywords": [
+      "tariff schedules",
+      "cost of goods",
+      "3-5%"
+    ]
+  },
+  {
+    "query": "What imported goods are subject to new tariffs?",
+    "expected_keywords": [
+      "imported",
+      "components",
+      "tariffs"
+    ]
+  },
+  {
+    "query": "Is there regulatory risk from trade policy?",
+    "expected_keywords": [
+      "trade policy",
+      "tariffs"
+    ]
+  },
+  {
+    "query": "What is the estimated COGS impact from tariffs?",
+    "expected_keywords": [
+      "3-5%",
+      "cost of goods sold",
+      "tariff"
+    ]
+  },
+  {
+    "query": "Could tariffs remain through the next fiscal year?",
+    "expected_keywords": [
+      "tariff schedules",
+      "next fiscal year"
+    ]
+  },
+  {
+    "query": "What international trade risks does the company face?",
+    "expected_keywords": [
+      "trade policy",
+      "tariffs",
+      "imported components"
+    ]
+  },
+  {
+    "query": "What is the customer concentration risk?",
+    "expected_keywords": [
+      "10%",
+      "customer",
+      "concentration"
+    ]
+  },
+  {
+    "query": "How concentrated is the company's revenue?",
+    "expected_keywords": [
+      "concentrated",
+      "enterprise customers",
+      "revenue"
+    ]
+  },
+  {
+    "query": "What happens if the company loses a major customer?",
+    "expected_keywords": [
+      "loss",
+      "major customer",
+      "material adverse"
+    ]
+  },
+  {
+    "query": "What percentage of revenue could be lost from a single customer?",
+    "expected_keywords": [
+      "10%",
+      "revenue",
+      "single"
+    ]
+  },
+  {
+    "query": "Are there risks from customer dependency?",
+    "expected_keywords": [
+      "enterprise customers",
+      "revenue",
+      "concentrated"
+    ]
+  },
+  {
+    "query": "Could losing one customer materially affect the business?",
+    "expected_keywords": [
+      "material adverse",
+      "financial condition",
+      "customer"
+    ]
+  },
+  {
+    "query": "How large are the company's biggest customers?",
+    "expected_keywords": [
+      "10%",
+      "total revenue",
+      "enterprise"
+    ]
+  },
+  {
+    "query": "What type of customers does the company serve?",
+    "expected_keywords": [
+      "enterprise customers",
+      "large"
+    ]
+  },
+  {
+    "query": "Is revenue diversified across many customers?",
+    "expected_keywords": [
+      "concentrated",
+      "small number",
+      "enterprise"
+    ]
+  },
+  {
+    "query": "What is the risk from having few large customers?",
+    "expected_keywords": [
+      "concentrated",
+      "major customer",
+      "10%"
+    ]
+  },
+  {
+    "query": "Could a single customer loss affect financial condition?",
+    "expected_keywords": [
+      "material adverse",
+      "financial condition"
+    ]
+  },
+  {
+    "query": "What revenue concentration risks exist?",
+    "expected_keywords": [
+      "concentrated",
+      "enterprise customers",
+      "10%"
+    ]
+  },
+  {
+    "query": "How dependent is the company on individual customers?",
+    "expected_keywords": [
+      "single major customer",
+      "10%",
+      "revenue"
+    ]
+  },
+  {
+    "query": "Is there customer-related financial risk?",
+    "expected_keywords": [
+      "customer",
+      "revenue",
+      "material adverse"
+    ]
+  },
+  {
+    "query": "What would happen to revenue if a top customer left?",
+    "expected_keywords": [
+      "10%",
+      "revenue",
+      "material adverse"
+    ]
+  },
+  {
+    "query": "Does the company have diversified customer relationships?",
+    "expected_keywords": [
+      "concentrated",
+      "small number",
+      "enterprise"
+    ]
+  },
+  {
+    "query": "What cybersecurity risks does the company face?",
+    "expected_keywords": [
+      "security breach",
+      "cloud",
+      "operations"
+    ]
+  },
+  {
+    "query": "How does the company depend on cloud infrastructure?",
+    "expected_keywords": [
+      "cloud infrastructure",
+      "data processing"
+    ]
+  },
+  {
+    "query": "What could happen during a cloud provider outage?",
+    "expected_keywords": [
+      "outage",
+      "disrupt operations",
+      "customer trust"
+    ]
+  },
+  {
+    "query": "Is there risk from security breaches?",
+    "expected_keywords": [
+      "security breach",
+      "customer trust"
+    ]
+  },
+  {
+    "query": "What data processing risks exist?",
+    "expected_keywords": [
+      "cloud infrastructure",
+      "data processing"
+    ]
+  },
+  {
+    "query": "Could a security breach harm customer trust?",
+    "expected_keywords": [
+      "security breach",
+      "customer trust"
+    ]
+  },
+  {
+    "query": "How reliant is the company on cloud providers?",
+    "expected_keywords": [
+      "cloud infrastructure",
+      "majority",
+      "data processing"
+    ]
+  },
+  {
+    "query": "What operational risks come from cloud dependency?",
+    "expected_keywords": [
+      "outage",
+      "disrupt operations",
+      "cloud"
+    ]
+  },
+  {
+    "query": "Is there technology infrastructure risk?",
+    "expected_keywords": [
+      "cloud infrastructure",
+      "outage",
+      "security breach"
+    ]
+  },
+  {
+    "query": "What happens if a major cloud provider has an outage?",
+    "expected_keywords": [
+      "extended outage",
+      "disrupt operations"
+    ]
+  },
+  {
+    "query": "Are there risks to customer data?",
+    "expected_keywords": [
+      "security breach",
+      "customer trust"
+    ]
+  },
+  {
+    "query": "What IT risks are mentioned in the filing?",
+    "expected_keywords": [
+      "cloud",
+      "outage",
+      "security breach"
+    ]
+  },
+  {
+    "query": "How could cloud disruptions affect the business?",
+    "expected_keywords": [
+      "disrupt operations",
+      "cloud",
+      "customer trust"
+    ]
+  },
+  {
+    "query": "Is the company exposed to third-party technology risks?",
+    "expected_keywords": [
+      "cloud infrastructure providers",
+      "outage"
+    ]
+  },
+  {
+    "query": "What currency risks does the company face?",
+    "expected_keywords": [
+      "currency",
+      "euro",
+      "yen"
+    ]
+  },
+  {
+    "query": "How did exchange rates affect revenue?",
+    "expected_keywords": [
+      "2%",
+      "revenue",
+      "currency"
+    ]
+  },
+  {
+    "query": "Which currencies impact the business?",
+    "expected_keywords": [
+      "euro",
+      "Japanese yen"
+    ]
+  },
+  {
+    "query": "What was the currency impact on reported revenue?",
+    "expected_keywords": [
+      "2%",
+      "constant-currency",
+      "revenue"
+    ]
+  },
+  {
+    "query": "Are there foreign exchange risks?",
+    "expected_keywords": [
+      "foreign currency",
+      "exchange rate",
+      "fluctuations"
+    ]
+  },
+  {
+    "query": "How much did currency fluctuations reduce revenue?",
+    "expected_keywords": [
+      "2%",
+      "revenue",
+      "currency"
+    ]
+  },
+  {
+    "query": "What is the constant-currency growth adjustment?",
+    "expected_keywords": [
+      "2%",
+      "constant-currency",
+      "growth"
+    ]
+  },
+  {
+    "query": "Did the euro affect reported revenue?",
+    "expected_keywords": [
+      "euro",
+      "revenue",
+      "currency"
+    ]
+  },
+  {
+    "query": "How significant is currency risk for this company?",
+    "expected_keywords": [
+      "2%",
+      "euro",
+      "yen",
+      "revenue"
+    ]
+  },
+  {
+    "query": "What foreign currency exposures exist?",
+    "expected_keywords": [
+      "euro",
+      "Japanese yen",
+      "exchange rate"
+    ]
+  },
+  {
+    "query": "Was revenue growth affected by currency movements?",
+    "expected_keywords": [
+      "2%",
+      "constant-currency",
+      "revenue"
+    ]
+  },
+  {
+    "query": "How did the Japanese yen impact financials?",
+    "expected_keywords": [
+      "Japanese yen",
+      "revenue",
+      "currency"
+    ]
+  },
+  {
+    "query": "What was the FX impact in the most recent quarter?",
+    "expected_keywords": [
+      "2%",
+      "most recent quarter",
+      "currency"
+    ]
+  },
+  {
+    "query": "How did total revenue perform year-over-year?",
+    "expected_keywords": [
+      "6%",
+      "revenue",
+      "year-over-year"
+    ]
+  },
+  {
+    "query": "What drove revenue growth?",
+    "expected_keywords": [
+      "cloud services",
+      "growth",
+      "revenue"
+    ]
+  },
+  {
+    "query": "How did the cloud services segment perform?",
+    "expected_keywords": [
+      "cloud services",
+      "growth",
+      "driven"
+    ]
+  },
+  {
+    "query": "What happened to operating margin?",
+    "expected_keywords": [
+      "operating margin",
+      "declined",
+      "120 basis points"
+    ]
+  },
+  {
+    "query": "By how much did operating margin decline?",
+    "expected_keywords": [
+      "120 basis points",
+      "operating margin"
+    ]
+  },
+  {
+    "query": "What caused the operating margin decline?",
+    "expected_keywords": [
+      "component costs",
+      "legal expenses",
+      "operating margin"
+    ]
+  },
+  {
+    "query": "How did hardware sales perform compared to cloud?",
+    "expected_keywords": [
+      "hardware",
+      "softness",
+      "cloud services"
+    ]
+  },
+  {
+    "query": "What offset the revenue growth?",
+    "expected_keywords": [
+      "hardware",
+      "softness",
+      "supply chain"
+    ]
+  },
+  {
+    "query": "Did the company grow revenue overall?",
+    "expected_keywords": [
+      "6%",
+      "revenue",
+      "increased"
+    ]
+  },
+  {
+    "query": "What segments contributed to revenue?",
+    "expected_keywords": [
+      "cloud services",
+      "hardware"
+    ]
+  },
+  {
+    "query": "Were there any areas of revenue weakness?",
+    "expected_keywords": [
+      "hardware",
+      "softness"
+    ]
+  },
+  {
+    "query": "How did elevated costs affect profitability?",
+    "expected_keywords": [
+      "component costs",
+      "operating margin",
+      "120 basis points"
+    ]
+  },
+  {
+    "query": "What is the overall financial health based on the filing?",
+    "expected_keywords": [
+      "revenue",
+      "6%",
+      "operating margin"
+    ]
+  },
+  {
+    "query": "Did legal expenses impact financial results?",
+    "expected_keywords": [
+      "legal expenses",
+      "operating margin",
+      "litigation"
+    ]
+  },
+  {
+    "query": "What was the revenue growth rate?",
+    "expected_keywords": [
+      "6%",
+      "year-over-year",
+      "revenue"
+    ]
+  },
+  {
+    "query": "How did the company's margins change?",
+    "expected_keywords": [
+      "operating margin",
+      "declined",
+      "120 basis points"
+    ]
+  },
+  {
+    "query": "What factors compressed operating margins?",
+    "expected_keywords": [
+      "component costs",
+      "legal expenses",
+      "elevated"
+    ]
+  }
+]

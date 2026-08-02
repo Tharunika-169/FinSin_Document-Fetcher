@@ -1,0 +1,1077 @@
+[
+  {
+    "text": "We have received subpoenas from federal authorities related to our accounting practices.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Transaction costs associated with currency conversion have increased due to market volatility.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "We are currently subject to patent infringement claims filed by a competitor in the United States District Court for the District of Delaware.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "The implementation of carbon pricing mechanisms could increase our operating costs significantly.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Compliance with evolving data privacy laws increases the stakes of any cybersecurity failure.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "A whistleblower complaint has triggered an internal investigation and potential regulatory scrutiny.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Anti-dumping duties imposed on our exports to certain markets have reduced our price competitiveness.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Legacy systems that have not been fully upgraded present known security vulnerabilities.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "We are contesting a government enforcement action challenging our pricing practices.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Revenue growth was partially offset by a $22 million unfavorable impact from foreign currency translation.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Our long-term contracts with international customers do not always include currency adjustment clauses.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Our current ratio stands at 1.3x, providing adequate short-term liquidity.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Compliance with evolving cybersecurity regulations across multiple jurisdictions is increasingly costly.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Our leadership development program graduated 150 participants, strengthening our management pipeline.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "New FDA regulations may extend the approval timeline for our pipeline products by 12 to 18 months.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "We have been unable to secure long-term supply agreements for several critical materials.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "We are monitoring proposed changes to healthcare regulations that could affect reimbursement rates.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Freight costs increased by 35% year-over-year due to container shipping constraints.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "We expanded our internship program, hosting over 200 students from diverse academic backgrounds.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Free cash flow decreased by 15% as capital expenditures rose to support capacity expansion.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Climate-related events have increased the frequency of disruptions across our supplier network.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Insider threats from employees or contractors with system access remain a significant concern.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "The effective tax rate for the year was 23%, compared to 21% in the prior year.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Gross margin improved by 200 basis points due to favorable product mix and cost reduction initiatives.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "SG&A expenses as a percentage of revenue remained flat at 18% despite inflationary pressures.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Product recall litigation has been initiated following reports of safety defects in our devices.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "A data breach involving customer personal information could result in significant liability and reputational harm.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Global shipping delays have extended our average delivery timeline from 4 weeks to 9 weeks.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Our reliance on a small number of enterprise clients makes revenue forecasting less predictable.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Interest rate differentials across currencies affect the cost of our hedging instruments.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "The company's safety record improved, with lost-time incident rates declining by 20%.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "A shortage of rare earth minerals could significantly impact our ability to manufacture key components.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Rising raw material costs, particularly for steel and aluminum, have compressed our margins.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "We offer volume discounts to retain major customers, which reduces our average selling price.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Legal costs associated with ongoing patent defense have increased by 40% year-over-year.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Our manufacturing facilities operate well within regulatory limits for emissions and waste.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Revenue from our Asia-Pacific segment is particularly sensitive to movements in the Chinese yuan.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Our insurance coverage for cyber incidents may not be sufficient to cover all potential losses.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "We may be subject to additional regulatory requirements following the adoption of new industry standards.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Class certification has been granted in a consumer fraud case involving our subscription services.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "We have allocated $8 million in additional capital expenditure for cybersecurity upgrades this fiscal year.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "We derive a substantial portion of our revenue from contracts that are subject to annual renewal.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We maintain incident response plans, but their effectiveness in a real attack scenario remains untested at scale.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "The global chip shortage has forced us to redesign certain products to use alternative components.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Same-store sales declined 3% in the most recent quarter, reflecting softer consumer demand.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "We maintain limited inventory buffers, making us vulnerable to even short-term supply disruptions.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Lead times for key electronic components have increased from 12 weeks to over 30 weeks.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "The company faces potential liability from environmental contamination at legacy manufacturing sites.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "We experienced a denial-of-service attack that temporarily disrupted access to our customer portal.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Approximately 40% of our revenue is denominated in foreign currencies, primarily the euro and British pound.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Countervailing duties assessed against our products in certain export markets have reduced revenue.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "We have no assurance that our key customers will continue purchasing at current levels.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Earnings per share increased to $4.12 from $3.85, reflecting both revenue growth and share repurchases.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Stricter building codes and safety regulations may increase construction costs for our development projects.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Revenue from recurring subscription services grew 22% and now represents 35% of total revenue.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "We face uncertainty regarding the regulatory treatment of our novel product categories.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "The bankruptcy or financial distress of a major customer could result in significant bad debt expense.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We are evaluating dual-sourcing strategies to mitigate concentration risk in our supply chain.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "New tariffs on imported goods from China have increased our cost of goods sold by approximately 3-5%.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "The board of directors approved a new long-term strategic plan focused on innovation and market expansion.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "We use derivative instruments to hedge a portion of our foreign currency exposure.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Changes in environmental regulations could require significant capital expenditures for compliance.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Supply chain disruptions, including delays in semiconductor components from third-party manufacturers in Taiwan, increased our unit costs by approximately 8%.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Backlog at year-end stood at $1.2 billion, providing visibility into future revenue.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Our customer base is geographically concentrated, with 70% of sales in North America.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We were named to the Dow Jones Sustainability Index for the fifth consecutive year.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Intellectual property disputes with multiple parties could restrict our ability to sell certain products.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Our top customer reduced its purchase volume by 15% in the most recent quarter.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Remote work arrangements have expanded our attack surface and introduced new endpoint security challenges.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Third-party service providers with access to our systems may introduce additional cybersecurity vulnerabilities.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Customer consolidation in our industry has increased buyer power and compressed our margins.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We recorded a goodwill impairment charge of $45 million related to our European reporting unit.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "We repurchased $200 million of common stock during the year under our existing buyback program.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Strategic partnerships formed during the year are expected to open new distribution channels.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Ongoing litigation related to product liability claims could result in significant financial exposure.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Our debt portfolio includes foreign-currency-denominated obligations that are subject to exchange rate risk.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Total revenue increased 4% year-over-year, driven by growth in our cloud services segment.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "New consumer protection regulations may limit our ability to collect and use customer data.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Settlements of outstanding litigation matters totaled $28 million during the fiscal year.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "We do not hedge all foreign currency exposures, and unhedged positions may result in losses.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "We invest heavily in cybersecurity measures, but no system can guarantee complete protection against intrusion.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Proposed trade agreements could alter tariff structures that currently benefit our cost position.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Multi-currency cash pooling arrangements help us manage liquidity across our global operations.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Hyperinflation in certain operating markets has required us to adjust pricing frequently.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Sanctions compliance requirements have forced us to exit certain markets entirely.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Our just-in-time inventory model amplifies the impact of any upstream supply disruption.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "The increasing sophistication of threat actors requires continuous investment in security infrastructure.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Our employee satisfaction scores have improved for the third consecutive year.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Our research partnerships with leading universities continue to produce promising early-stage innovations.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "The loss of a single government contract last year resulted in a 10% decline in segment revenue.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Tariff escalation between major economies could disrupt our pricing strategy and competitiveness.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Government contract renewals represent a significant portion of our expected future revenue.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "The company celebrated its 50th anniversary, reflecting a long history of stable operations.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "We face potential liability under environmental remediation statutes at three former operating sites.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "A successful cyberattack could disrupt our operations, compromise intellectual property, or expose sensitive data.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Supply chain cyberattacks, where a vendor's compromised software affects our systems, are an emerging risk.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "The company has established litigation reserves of $15 million for probable and estimable losses.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "The devaluation of the Turkish lira resulted in a $5 million impairment of our local subsidiary's assets.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "We are actively working to diversify our customer base to reduce concentration risk.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We detected and contained a phishing attack that targeted employee credentials during the quarter.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "We face basis risk where our hedging instruments do not perfectly offset the underlying currency exposure.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "A strengthening U.S. dollar negatively impacts the translated value of our international earnings.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Our largest customer has indicated it may diversify its supplier base, which could reduce our order volume.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Foreign currency translation adjustments reduced shareholders' equity by $25 million during the year.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Exchange rate fluctuations between the yen and the dollar affect the cost of components sourced from Japan.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "We are involved in several pending lawsuits related to employment practices and workplace conditions.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Our operational technology systems controlling manufacturing equipment are increasingly targeted by attackers.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Research and development spending increased to 12% of revenue as we invested in next-generation products.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Regulatory fragmentation across jurisdictions increases the complexity and cost of our compliance programs.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Our philanthropic foundation donated $10 million to educational and environmental causes during the year.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Export control restrictions limit our ability to sell certain technologies to customers in specific countries.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "We conduct regular penetration testing and vulnerability assessments across our IT environment.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Customer trust could be severely damaged if sensitive financial data were exposed in a breach.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "We are subject to data protection regulations that impose penalties for security breaches.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Net income for the fiscal year was $340 million, compared to $310 million in the prior year.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Delayed payments from a major customer strained our working capital position during the quarter.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "The company must adapt to new labor regulations that increase minimum wage requirements in several states.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "The company maintains a diversified portfolio of products and services across multiple industries.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Warehousing capacity constraints have limited our ability to build safety stock.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "We have maintained investment-grade credit ratings from all three major rating agencies.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "A former business partner has filed suit alleging breach of contract and seeking $50 million in damages.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Data breach litigation is pending in multiple states following a cybersecurity incident last year.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Interest expense increased by $8 million due to rising rates on our variable-rate debt.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "A shift in purchasing patterns by our largest customers could significantly affect quarterly revenue.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Our reliance on single-source suppliers for certain parts creates vulnerability to supply interruptions.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "The termination of our agreement with our largest distributor would require finding alternative channels.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We incurred $12 million in expedited shipping costs to mitigate supply chain delays last quarter.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Transportation bottlenecks at key distribution centers have resulted in delayed customer deliveries.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Import licensing requirements in key markets have delayed product availability.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "We successfully transitioned our corporate headquarters to a LEED-certified green building.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Compliance with new emissions standards will require retrofitting several manufacturing facilities.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Our hedging program covers approximately 60% of anticipated foreign currency cash flows over the next 12 months.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Ransomware attacks on companies in our industry have increased significantly over the past year.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "A 10% adverse movement in the euro-to-dollar exchange rate would reduce annual operating income by approximately $12 million.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "We launched a new employee wellness program that has seen participation rates exceeding 60%.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "We are party to arbitration proceedings with a joint venture partner over disputed royalties.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Border restrictions and customs delays have added unpredictability to our logistics operations.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "We are subject to evolving regulations regarding artificial intelligence and automated decision-making.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "An adverse ruling in the patent case could require us to pay royalties or redesign key products.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Our top three customers accounted for approximately 45% of total revenue in the fiscal year.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Revenue concentration among a small number of government contracts exposes us to budgetary uncertainty.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Antitrust investigations in the European Union could result in substantial fines.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "We have limited long-term contracts with our largest customers and they may reduce orders at any time.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We have experienced attempted cyberattacks targeting our network infrastructure and customer databases.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "We achieved cost savings of $30 million through our restructuring program initiated last year.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Our debt-to-equity ratio increased to 1.8x following the acquisition completed in the third quarter.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Pandemic-related factory closures in key supplier regions caused a three-month production gap.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Our brand continues to rank among the top five in customer satisfaction surveys within our category.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "We regularly reassess our hedging strategy in response to changing macroeconomic conditions.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "New financial reporting requirements will increase our compliance costs and audit complexity.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Multi-district litigation has been consolidated against us regarding alleged product defects.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Our supply of key materials remains well-diversified across multiple qualified vendors.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "A fire at a key supplier's facility disrupted our production schedule for approximately six weeks.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "We cannot predict the outcome of pending legal proceedings, and adverse results could materially affect our financial position.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "We are exposed to translation risk on the balance sheets of our foreign subsidiaries.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "A single retail partner represents 22% of our annual sales volume.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We operate in highly regulated industries where changes in government policy can significantly impact demand.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Unfavorable exchange rate movements reduced our reported revenue by $18 million on a constant-currency basis.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Vendor quality issues led to a recall of components affecting three product lines.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Dependence on a few large distributors limits our pricing power and negotiating flexibility.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "The company is a defendant in a class action lawsuit alleging violations of securities laws.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Failure to protect proprietary algorithms and trade secrets could undermine our competitive advantage.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Our reliance on cloud-based systems introduces risks related to service availability and data security.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Our manufacturing operations are concentrated in Southeast Asia, exposing us to regional supply chain risks.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Changes to tax policy in jurisdictions where we operate could increase our effective tax rate.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "We recently received industry recognition for our sustainability and corporate governance practices.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Trade policy uncertainty makes it difficult to commit to long-term supply and pricing arrangements.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "The loss of any major customer could have a material adverse effect on our financial results.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "The consolidation of suppliers in our industry has reduced our negotiating leverage and flexibility.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Approximately 60% of our backlog is attributable to five customers.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Employee retention rates remain above industry averages across all major operating divisions.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Customer Net Promoter Score improved to 72, reflecting strong satisfaction with our products and support.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "The regulatory landscape for digital assets remains uncertain and could affect our business model.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "We completed the integration of last year's acquisition ahead of schedule and under budget.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Consumer protection lawsuits in multiple jurisdictions allege deceptive marketing practices.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Inventory turnover slowed to 4.2x from 5.1x, reflecting buildup ahead of anticipated demand.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "New chemical safety regulations require reformulation of several of our product lines.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Community engagement programs contributed over 50,000 volunteer hours during the fiscal year.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "We are defending against trade secret misappropriation claims brought by a former supplier.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "We depend on a limited number of suppliers for critical raw materials used in our products.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Regulatory approval delays in the European market have postponed the launch of two key products.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Currency controls in certain countries limit our ability to repatriate earnings efficiently.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "Revenue from our top ten customers has increased as a percentage of total sales over the past three years.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "We are subject to ongoing monitoring under a consent decree related to prior environmental violations.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Key account relationships are managed by a small team, creating personnel dependency risk.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "The company's diversity and inclusion initiatives have resulted in measurable improvements in workforce representation.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "We generated $520 million in operating cash flow, sufficient to fund planned capital investments.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Operating margin declined 120 basis points due to elevated component costs and increased legal expenses.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "We declared dividends totaling $1.60 per share, representing a 5% increase over the prior year.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "The statute of limitations has not expired on several potential claims related to prior acquisitions.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Currency volatility in emerging markets where we operate has compressed margins in those regions.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "We hosted our annual innovation summit, which generated over 300 new product ideas from employees.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "The weakening of the Brazilian real has made our exports from Brazil more competitive but reduced local purchasing power.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "A prolonged system outage caused by a cyberattack could materially affect our revenue and operations.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "We anticipate increased legal expenses as several matters move toward trial in the coming year.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Former employees have filed wrongful termination suits alleging retaliation for internal complaints.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Sanctions on certain countries have restricted access to previously reliable sources of raw materials.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Disruptions at major ports have delayed inbound shipments of components critical to our assembly operations.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Natural disasters in regions where our suppliers operate could halt production for extended periods.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Several of our largest customers operate in cyclical industries, adding volatility to our revenue stream.",
+    "label": "customer concentration risk",
+    "label_id": 1
+  },
+  {
+    "text": "Our cost structure includes significant euro-denominated expenses, creating a natural partial hedge.",
+    "label": "currency risk",
+    "label_id": 0
+  },
+  {
+    "text": "We rely on air freight as a backup during supply crunches, significantly increasing logistics costs.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Board-level oversight of cybersecurity risk has been formalized through a dedicated committee.",
+    "label": "cybersecurity risk",
+    "label_id": 2
+  },
+  {
+    "text": "Our technology infrastructure migration to modern platforms was completed with no service disruptions.",
+    "label": "no significant risk",
+    "label_id": 5
+  },
+  {
+    "text": "Accounts receivable days outstanding increased from 42 to 56 days, indicating slower collections.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Our ability to fulfill large orders depends on timely delivery of subassemblies from contract manufacturers.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Our weighted average cost of capital is estimated at 9.5%, which we use as the hurdle rate for new investments.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "Regulatory investigations into our sales practices could lead to enforcement actions or penalties.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Insurance coverage for certain litigation matters may be insufficient to cover potential damages.",
+    "label": "litigation risk",
+    "label_id": 4
+  },
+  {
+    "text": "Proposed legislation would impose stricter data privacy requirements on companies in our sector.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Import duties on raw materials have eroded margins in our international operations.",
+    "label": "regulatory or tariff risk",
+    "label_id": 6
+  },
+  {
+    "text": "Working capital requirements increased due to longer payment terms negotiated by key customers.",
+    "label": "financial performance",
+    "label_id": 3
+  },
+  {
+    "text": "We experienced production shutdowns at two facilities due to inability to source key inputs.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Geopolitical tensions between major trading partners threaten the stability of our sourcing arrangements.",
+    "label": "supply chain risk",
+    "label_id": 7
+  },
+  {
+    "text": "Political instability in certain regions amplifies currency risk beyond normal market fluctuations.",
+    "label": "currency risk",
+    "label_id": 0
+  }
+]

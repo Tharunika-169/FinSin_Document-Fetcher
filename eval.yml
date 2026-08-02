@@ -1,0 +1,39 @@
+name: FinSight Eval Gate
+
+# Runs on every pull request to main
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install -q transformers sentence-transformers rank_bm25 \
+            peft datasets scikit-learn torch psycopg2-binary pgvector \
+            langgraph langchain-core accelerate bitsandbytes pandas
+
+      - name: Run eval harness
+        env:
+          SUPABASE_CONNECTION_STRING: ${{ secrets.SUPABASE_CONNECTION_STRING }}
+          LANGCHAIN_TRACING_V2: "true"
+          LANGCHAIN_API_KEY: ${{ secrets.LANGSMITH_API_KEY }}
+          LANGCHAIN_PROJECT: "finsight-eval-ci"
+        run: python eval_harness.py
+
+      - name: Upload eval results
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: eval_results.csv
