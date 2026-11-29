@@ -1,5 +1,6 @@
 name: FinSight Eval Gate
 
+# Runs on every pull request to main
 on:
   pull_request:
     branches: [main]

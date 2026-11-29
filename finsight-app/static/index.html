@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinSight — AI Financial Filing Analyst</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0a0a0f;
+            color: #e0e0e0;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #888;
+            font-size: 0.95rem;
+            margin-bottom: 32px;
+        }
+
+        .input-section {
+            background: #151520;
+            border: 1px solid #2a2a3a;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .input-group {
+            flex: 1;
+        }
+
+        .input-group.ticker {
+            flex: 0.3;
+        }
+
+        label {
+            display: block;
+            font-size: 0.85rem;
+            color: #aaa;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px 16px;
+            background: #0d0d14;
+            border: 1px solid #2a2a3a;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #4a7fff;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 60px;
+            font-family: inherit;
+        }
+
+        .examples {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .example-btn {
+            padding: 6px 14px;
+            background: #1a1a2e;
+            border: 1px solid #2a2a3a;
+            border-radius: 20px;
+            color: #8a8aaa;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .example-btn:hover {
+            background: #252540;
+            color: #fff;
+            border-color: #4a7fff;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #4a7fff, #3a5fcc);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .submit-btn:hover { opacity: 0.9; }
+        .submit-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+            display: none;
+        }
+
+        .loading.active { display: block; }
+
+        .spinner {
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            border: 3px solid #333;
+            border-top-color: #4a7fff;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin-bottom: 12px;
+        }
+
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .results {
+            display: none;
+        }
+
+        .results.active { display: block; }
+
+        .result-card {
+            background: #151520;
+            border: 1px solid #2a2a3a;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 16px;
+        }
+
+        .result-card h3 {
+            font-size: 0.85rem;
+            color: #4a7fff;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+
+        .result-card p, .result-card pre {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #ccc;
+            white-space: pre-wrap;
+        }
+
+        .critic-pass {
+            color: #4ade80;
+            font-weight: 600;
+        }
+
+        .critic-fail {
+            color: #f87171;
+            font-weight: 600;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #1a2440;
+            border: 1px solid #2a3a5a;
+            border-radius: 16px;
+            font-size: 0.8rem;
+            color: #7aafff;
+            margin: 3px 4px 3px 0;
+        }
+
+        .entity {
+            display: inline-block;
+            padding: 4px 12px;
+            background: #1a3020;
+            border: 1px solid #2a4a3a;
+            border-radius: 16px;
+            font-size: 0.8rem;
+            color: #7affaa;
+            margin: 3px 4px 3px 0;
+        }
+
+        .meta-row {
+            display: flex;
+            gap: 24px;
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px solid #2a2a3a;
+        }
+
+        .meta-item {
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        .meta-item span {
+            color: #aaa;
+            font-weight: 600;
+        }
+
+        .error-msg {
+            background: #2a1515;
+            border: 1px solid #5a2020;
+            border-radius: 8px;
+            padding: 16px;
+            color: #f87171;
+            display: none;
+        }
+
+        .error-msg.active { display: block; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 FinSight</h1>
+        <p class="subtitle">AI-powered multi-agent analysis of SEC financial filings. Enter any US public company ticker and ask a question about their latest 10-K.</p>
+
+        <div class="input-section">
+            <div class="examples">
+                <button class="example-btn" onclick="setExample('AAPL', 'What are the main risk factors?')">Apple — Risk Factors</button>
+                <button class="example-btn" onclick="setExample('MSFT', 'What litigation risks does the company face?')">Microsoft — Litigation</button>
+                <button class="example-btn" onclick="setExample('TSLA', 'How did revenue perform year-over-year?')">Tesla — Revenue</button>
+                <button class="example-btn" onclick="setExample('GOOG', 'What cybersecurity risks are mentioned?')">Google — Cybersecurity</button>
+            </div>
+
+            <div class="input-row">
+                <div class="input-group ticker">
+                    <label>Ticker</label>
+                    <input type="text" id="ticker" value="AAPL" placeholder="AAPL">
+                </div>
+                <div class="input-group">
+                    <label>Your Question</label>
+                    <input type="text" id="question" value="What are the main risk factors?" placeholder="What are the main risk factors?">
+                </div>
+            </div>
+
+            <button class="submit-btn" id="submitBtn" onclick="analyze()">Analyze Filing</button>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Fetching filing and running multi-agent pipeline...<br>This takes 1-2 minutes on a T4 GPU.</p>
+        </div>
+
+        <div class="error-msg" id="error"></div>
+
+        <div class="results" id="results">
+            <div class="result-card">
+                <h3>📝 Risk Report</h3>
+                <p id="report"></p>
+            </div>
+
+            <div class="result-card">
+                <h3>✅ Critic Verdict</h3>
+                <p id="critic"></p>
+            </div>
+
+            <div class="result-card">
+                <h3>🏷️ Risk Tags</h3>
+                <div id="tags"></div>
+            </div>
+
+            <div class="result-card">
+                <h3>🔍 Entities</h3>
+                <div id="entities"></div>
+            </div>
+
+            <div class="meta-row">
+                <div class="meta-item">Latency: <span id="latency"></span></div>
+                <div class="meta-item">Chunks: <span id="chunks"></span></div>
+                <div class="meta-item">Filing size: <span id="filingSize"></span></div>
+                <div class="meta-item">Retries: <span id="retries"></span></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function setExample(ticker, question) {
+            document.getElementById('ticker').value = ticker;
+            document.getElementById('question').value = question;
+        }
+
+        async function analyze() {
+            const ticker = document.getElementById('ticker').value.trim();
+            const question = document.getElementById('question').value.trim();
+
+            if (!ticker || !question) { alert('Enter a ticker and question'); return; }
+
+            // UI state
+            document.getElementById('submitBtn').disabled = true;
+            document.getElementById('loading').classList.add('active');
+            document.getElementById('results').classList.remove('active');
+            document.getElementById('error').classList.remove('active');
+
+            try {
+                const resp = await fetch('/analyze', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ ticker, question }),
+                });
+
+                if (!resp.ok) {
+                    const err = await resp.json();
+                    throw new Error(err.detail || 'Request failed');
+                }
+
+                const data = await resp.json();
+
+                // Populate results
+                document.getElementById('report').textContent = data.report;
+
+                const criticEl = document.getElementById('critic');
+                criticEl.textContent = data.critic_verdict;
+                criticEl.className = data.critic_verdict.toUpperCase().startsWith('PASS') ? 'critic-pass' : 'critic-fail';
+
+                const tagsEl = document.getElementById('tags');
+                tagsEl.innerHTML = data.risk_tags.map(t =>
+                    `<span class="tag">${t.label} (${t.score})</span>`
+                ).join('');
+
+                const entEl = document.getElementById('entities');
+                entEl.innerHTML = data.entities.map(e =>
+                    `<span class="entity">${e.text} [${e.type}]</span>`
+                ).join('');
+
+                document.getElementById('latency').textContent = data.latency_seconds + 's';
+                document.getElementById('chunks').textContent = data.chunks_retrieved;
+                document.getElementById('filingSize').textContent = (data.filing_chars / 1000).toFixed(0) + 'K chars';
+                document.getElementById('retries').textContent = data.retries;
+
+                document.getElementById('results').classList.add('active');
+            } catch (e) {
+                const errEl = document.getElementById('error');
+                errEl.textContent = 'Error: ' + e.message;
+                errEl.classList.add('active');
+            } finally {
+                document.getElementById('loading').classList.remove('active');
+                document.getElementById('submitBtn').disabled = false;
+            }
+        }
+
+        // Allow Enter key to submit
+        document.getElementById('question').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') analyze();
+        });
+    </script>
+</body>
+</html>
